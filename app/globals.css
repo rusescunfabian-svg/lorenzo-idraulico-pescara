@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #070b12;
+  --foreground: #f4f6fb;
+  --surface: #0f1522;
+  --muted: #94a3b8;
+  --accent: #d4af37;
+  --accent-dim: #b8922a;
+  --line: rgba(148, 163, 184, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: #0a0f18;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
